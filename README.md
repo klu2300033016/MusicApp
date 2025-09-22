@@ -11,3 +11,4 @@ Currently, two official plugins are available:
 "# cicdMusiApp" 
 "# cicdMusiApp" 
 "# cicdMusiApp" 
+"# cicdMusiApp" 
